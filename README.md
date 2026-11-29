@@ -14,7 +14,7 @@ I also co-founded and helped build [HealthKart24](https://healthkart24.com), a h
 
 ## Skills
 
-**Languages:** Python, JavaScript  
+**Languages:** Python, JavaScript, Java
 **Machine learning:** scikit-learn, PyTorch, XGBoost, LightGBM  
 **Data:** pandas, NumPy, TF-IDF, Matplotlib, Seaborn  
 **Web:** Node.js, Express, Socket.IO
