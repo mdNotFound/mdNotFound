@@ -2,7 +2,7 @@
 
 I'm an AI/ML-focused developer building practical machine-learning projects and web applications. I'm currently open to **AI/ML and software engineering internship opportunities**.
 
-I also co-founded and helped build [HealthKart24](https://healthkart24.com), a healthcare platform.
+I also co-founded and helped build [Healthxon](https://healthxon.in), a healthcare platform.
 
 ## Featured projects
 
